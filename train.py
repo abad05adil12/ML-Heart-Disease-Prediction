@@ -117,7 +117,7 @@ trained_data.to_csv("trained_data.csv", index=False)
 print("Successfully generated 'trained_data.csv'!")
 
 X_train, X_test, y_train, y_test = train_test_split(
-    X_scaled, y, test_size=0.2, random_state=42, stratify=y
+    X_scaled, y, test_size=0.3, random_state=42, stratify=y
 )
 
 print(f"X_train shape: {X_train.shape}")
