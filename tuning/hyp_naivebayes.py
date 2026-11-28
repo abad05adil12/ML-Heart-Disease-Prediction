@@ -115,30 +115,36 @@ confusion = confusion_matrix(
 
 tn, fp, fn, tp = confusion.ravel()
 
+#how many total predictions were correct.
 print("Accuracy: {:.2f}%".format(
     accuracy_score(y_test, y_pred) * 100
 ))
 
+#how many were actually sick.
 print("Precision: {:.2f}%".format(
     precision_score(y_test, y_pred, zero_division=0) * 100
 ))
 
+#how many were correctly identified.
 print("Recall: {:.2f}%".format(
     recall_score(y_test, y_pred, zero_division=0) * 100
 ))
 
+#how many were correctly identified as healthy.
 print("Specificity: {:.2f}%".format(
     tn / (tn + fp) * 100 if (tn + fp) > 0 else 0
 ))
 
+#balanced average of precision and recall.
 print("F1 Score: {:.2f}%".format(
     f1_score(y_test, y_pred, zero_division=0) * 100
 ))
 
+#measures how well the model separates disease from no disease across all thresholds.
 print("ROC-AUC: {:.4f}".format(
     roc_auc_score(y_test, y_prob)
 ))
-
+#measures precision-recall balance across all thresholds.
 print("PR-AUC: {:.4f}".format(
     average_precision_score(y_test, y_prob)
 ))
@@ -155,7 +161,6 @@ ConfusionMatrixDisplay(
     confusion_matrix=confusion,
     display_labels=["No Disease", "Disease"]
 ).plot()
-
 plt.title("Tuned Naive Bayes Confusion Matrix")
 plt.tight_layout()
 plt.show()
@@ -165,7 +170,6 @@ RocCurveDisplay.from_predictions(
     y_prob,
     name="Tuned Naive Bayes"
 )
-
 plt.title("Tuned Naive Bayes ROC Curve")
 plt.tight_layout()
 plt.show()

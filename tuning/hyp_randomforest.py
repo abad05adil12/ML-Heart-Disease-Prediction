@@ -127,26 +127,32 @@ print("False Positive (FP):", fp)
 print("False Negative (FN):", fn)
 print("True Positive (TP):", tp)
 
-accuracy = accuracy_score(y_test, y_pred)
+accuracy = accuracy_score(y_test, y_pred) #how many total predictions were correct
 
+#how many were actually sick.
 precision = precision_score(
     y_test, y_pred, zero_division=0
 )
 
+#how many were correctly identified.
 recall = recall_score(
     y_test, y_pred, zero_division=0
 )
 
+#balanced average of precision and recall.
 f1 = f1_score(
     y_test, y_pred, zero_division=0
 )
 
+#how many were correctly identified as healthy.
 specificity = (
     tn / (tn + fp) if (tn + fp) > 0 else 0
 )
 
+#measures how well the model separates disease from no disease across all thresholds.
 roc_auc = roc_auc_score(y_test, y_prob)
 
+#measures precision-recall balance across all thresholds.
 pr_auc = average_precision_score(y_test, y_prob)
 
 print("Accuracy: {:.2f}%".format(accuracy * 100))
@@ -157,6 +163,7 @@ print("F1 Score: {:.2f}%".format(f1 * 100))
 print("ROC-AUC: {:.4f}".format(roc_auc))
 print("PR-AUC: {:.4f}".format(pr_auc))
 
+#show full report showing precision,recall and f1
 print(
     classification_report(
         y_test,
@@ -166,21 +173,21 @@ print(
     )
 )
 
+#Creates and displays a visual confusion matrix graph with proper labels.
 ConfusionMatrixDisplay(
     confusion_matrix=confusion,
     display_labels=["No Disease", "Disease"]
 ).plot()
-
 plt.title("Tuned Random Forest Confusion Matrix")
 plt.tight_layout()
 plt.show()
 
+#shows tradeoff between true positive rate and false positive rate at different thresholds.
 RocCurveDisplay.from_predictions(
     y_test,
     y_prob,
     name="Tuned Random Forest"
 )
-
 plt.title("Tuned Random Forest ROC Curve")
 plt.tight_layout()
 plt.show()
