@@ -1,6 +1,14 @@
 # ML-Heart-Disease-Prediction 
 
-A Machine Learning project for predicting the likelihood of heart disease using patient health and clinical attributes.
+A Machine Learning project for predicting the likelihood of heart disease using patient health and clinical attributes. Trained_data.csv was used for model training.
+
+## Project Files
+1. Recording link: https://drive.google.com/file/d/1DXoEkcs6AyGcjU2CKLFHjUaFGHvmKNzU/view?usp=sharing
+2. Presentation: [CVD_Prediction_Presentation.pptx](https://github.com/user-attachments/files/35566077/CVD_Prediction_Presentation.pptx)
+3. Research Report: [MLReasearchReport.pdf](https://github.com/user-attachments/files/35566372/MLReasearchReport.pdf)
+4. Plagiarism Report AI: [MLReasearchReport (2).pdf](https://github.com/user-attachments/files/35566116/MLReasearchReport.2.pdf)
+5. Similarity Report: [MLReasearchReport (1).pdf](https://github.com/user-attachments/files/35566121/MLReasearchReport.1.pdf)
+6. Dataset: https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset?resource=download
 
 ## Project Overview
 
@@ -29,6 +37,7 @@ The main objective is to understand how machine learning can be applied to healt
 * Prepare and preprocess the dataset for machine learning.
 * Identify important features for prediction.
 * Train classification models.
+* Suggestion based trained models.
 * Compare model performance using appropriate evaluation metrics.
 * Predict the likelihood of heart disease for new observations.
 
@@ -68,10 +77,11 @@ Typical features may include:
 * Gender
 * Blood pressure
 * Cholesterol
-* Blood glucose
+* Glucose
 * Heart rate
-* Chest pain characteristics
-* Smoking-related information
+* BMI
+* Cardio (Target Column)
+* Smoking Habits
 * Other relevant clinical attributes
 
 The target variable represents whether heart disease is present.
@@ -120,9 +130,9 @@ The project can evaluate multiple classification algorithms, such as:
 
 * Logistic Regression
 * Decision Tree
-* K-Nearest Neighbors (KNN)
+* Naive Bayes
+* Xgboost
 * Random Forest
-* Other suitable classification algorithms
 
 Different models can be compared to determine which performs best on the selected dataset.
 
@@ -181,22 +191,27 @@ For a medical prediction problem, **recall is particularly important** because f
 ML-Heart-Disease-Prediction/
 │
 ├── dataset/
-│   └── heart_disease.csv
+│   └── trained_data.csv
 │
-├── notebooks/
-│   └── heart_disease_prediction.ipynb
+├── Model Training/
+│   └── model_Regression.py
+|   └── train_Naivebayes.py
+|   └── DecisionTreeClassifier.py
+|   └── random_forest_classification.py
+|   └── train_Xgboost.py
 │
-├── src/
-│   ├── preprocessing.py
-│   ├── train.py
-│   └── predict.py
+├── tuned/
+│   ├── hyp_decision_tree.py
+│   ├── hyp_naivebayes.py
+│   ├── hyp_xgboost.py
+|   ├── hyp_randomforest.py
 │
-├── models/
-│   └── model.pkl
+├── Recommendation.py/
+│   └── recommendations.py
 │
-├── results/
-│   └── evaluation_results.txt
-│
+├── EDA and Preprocessing/
+│   └── EDAandPreprocessing.py
+│├── train.py
 ├── requirements.txt
 └── README.md
 ```
@@ -247,12 +262,6 @@ If the project uses a Vs Code:
 Vs Code
 ```
 
-Open the notebook:
-
-```text
-notebooks/heart_disease_prediction.py
-```
-
 Run the code:
 
 1. Load the dataset
@@ -296,8 +305,9 @@ Through this project, the following machine learning concepts are explored:
 * Train/Test Splitting
 * Logistic Regression
 * Decision Trees
-* KNN
 * Random Forest
+* Naive Bayes
+* Xgboost
 * Confusion Matrix
 * Accuracy
 * Precision
@@ -326,6 +336,8 @@ main
 Each contributor should create a separate branch, make changes, push the branch, and create a Pull Request before merging changes into `main`.
 
 ---
+## Conclusion 
+After Comparing all models Random Forest gets highest prediction among four Models with suggestions if you get positive result trained on 69304 rows and 14 columns. Used for early predictions for patients that they can early see known disease and follow ups clinical procedures.
 
 ## Disclaimer
 
