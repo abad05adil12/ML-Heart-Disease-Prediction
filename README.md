@@ -2,7 +2,8 @@
 
 A Machine Learning project for predicting the likelihood of heart disease using patient health and clinical attributes. Trained_data.csv was used for model training.
 
-** Recordings are same we just added two links because at google drive the links are different.
+Recordings are same we just added two links because at google drive the links are different.
+
 ## Project Files
 1. AlAbad Recording link: https://drive.google.com/file/d/1DXoEkcs6AyGcjU2CKLFHjUaFGHvmKNzU/view?usp=sharing
 2. Sharjeel Recording link: https://drive.google.com/drive/folders/1pI7j8mEhqrFvfFeLO8CJTkdEbmeBed5M
