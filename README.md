@@ -3,12 +3,13 @@
 A Machine Learning project for predicting the likelihood of heart disease using patient health and clinical attributes. Trained_data.csv was used for model training.
 
 ## Project Files
-1. Recording link: https://drive.google.com/file/d/1DXoEkcs6AyGcjU2CKLFHjUaFGHvmKNzU/view?usp=sharing
-2. Presentation: [CVD_Prediction_Presentation.pptx](https://github.com/user-attachments/files/35566077/CVD_Prediction_Presentation.pptx)
-3. Research Report: [MLReasearchReport.pdf](https://github.com/user-attachments/files/35566372/MLReasearchReport.pdf)
-4. Plagiarism Report AI: [MLReasearchReport (2).pdf](https://github.com/user-attachments/files/35566116/MLReasearchReport.2.pdf)
-5. Similarity Report: [MLReasearchReport (1).pdf](https://github.com/user-attachments/files/35566121/MLReasearchReport.1.pdf)
-6. Dataset: https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset?resource=download
+1. AlAbad Recording link: https://drive.google.com/file/d/1DXoEkcs6AyGcjU2CKLFHjUaFGHvmKNzU/view?usp=sharing
+2. Sharjeel Recording link: https://drive.google.com/drive/folders/1pI7j8mEhqrFvfFeLO8CJTkdEbmeBed5M
+3. Presentation: [CVD_Prediction_Presentation.pptx](https://github.com/user-attachments/files/35566077/CVD_Prediction_Presentation.pptx)
+4. Research Report: [MLReasearchReport.pdf](https://github.com/user-attachments/files/35566372/MLReasearchReport.pdf)
+5. Plagiarism Report AI: [MLReasearchReport (2).pdf](https://github.com/user-attachments/files/35566116/MLReasearchReport.2.pdf)
+6. Similarity Report: [MLReasearchReport (1).pdf](https://github.com/user-attachments/files/35566121/MLReasearchReport.1.pdf)
+7. Dataset: https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset?resource=download
 
 ## Project Overview
 
