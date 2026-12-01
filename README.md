@@ -1,6 +1,6 @@
 # ML-Heart-Disease-Prediction 
 
-A Machine Learning project for predicting the likelihood of heart disease using patient health and clinical attributes. Trained_data.csv was used for model training.
+A Machine Learning project for predicting the likelihood of heart disease using patient health and clinical attributes. Trained_data.csv was used for model training. According to result our model will give suggestions what precautions should a patient will take in order to recover from disease. 
 
 Recordings are same we just added two links because at google drive the links are different.
 
